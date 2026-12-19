@@ -4,6 +4,18 @@ Streamlit app for the Introduction to Machine Learning final exam.
 It predicts a student's final Portuguese grade **G3 (0–20)** with our best project model,
 **Linear Regression** (Week 4: test RMSE 1.2129, MAE 0.7716, R² 0.8491).
 
+## 🚀 Live demo
+**Open the app:** https://team73-grade-predictor-qhv8l4ztsjjs2ny9bjhtju.streamlit.app
+(no login; if it shows "app is asleep", click the button to wake it up and wait about 30 seconds)
+
+**Try it in 3 steps**
+1. Click **Example 1: strong student**, then **Predict final grade** → about **15.9 / 20** (the real grade was 16).
+2. Click **Example 2: late improver**, then **Predict final grade** → about **8.2 / 20**, below 10, so the app shows a warning (the real grade was 11).
+3. Or set your own values: move the **G1** and **G2** sliders, choose failures, absences and study time, then click **Predict final grade**.
+
+The app also explains **how we predicted the grades** (data, analysis, preprocessing, model) and shows a **model performance** table comparing Linear Regression, SVR, KNN and the Decision Tree.
+
+## Files
 | File | What it is |
 |---|---|
 | `app.py` | The Streamlit app (title, inputs, Predict button, prediction) |
